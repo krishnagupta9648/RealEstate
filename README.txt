@@ -1,7 +1,2 @@
-Template Name: Property
-Template Author: Untree.co
-Template License: https://creativecommons.org/licenses/by/3.0/
-Author URI: https://untree.co/
+Demo: super-choux-3e89d4.netlify.app
 
-Twitter: https://twitter.com/Untree_co
-Facebook: https://web.facebook.com/Untree.co/
